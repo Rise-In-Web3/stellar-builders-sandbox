@@ -55,5 +55,3 @@ the period's rewards.
   permission: the bot reads the `checkin` result through public-repo access,
   so **keep this repo public**.
 - Never add workflows that use `pull_request_target` or secrets.
-
-Testing my check-in.
